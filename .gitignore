@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+
+# Ambientes virtuais
+.venv/
+venv/
+env/
+
+# Segredos / dados de engajamento
+config/scope.yaml
+
+# Logs
+logs/*.jsonl
+logs/*.log
+
+# Editores / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

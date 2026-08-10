@@ -1,0 +1,17 @@
+# Escopo autorizado do engajamento atual.
+# Nenhuma tool deve executar contra um alvo que não esteja listado aqui.
+# Preencher antes de cada engajamento/CTF.
+
+engagement: null   # nome/identificador do engajamento ou CTF
+
+allowed_targets:
+  # - 10.0.0.0/24
+  # - example.htb
+  # - 192.168.56.10
+
+allowed_domains:
+  # - meusite-de-teste.local
+
+notes: >
+  Template vazio. O agente deve recusar qualquer ação de recon/exploit
+  contra alvo fora desta lista.
